@@ -6,7 +6,7 @@
 
 **Finanzas · Bienes raíces · Importación · Tecnología**
 
-![Santiago, RD](https://img.shields.io/badge/📍_Santiago-República_Dominicana-0A2540?style=for-the-badge)
+![Punta Cana, RD](https://img.shields.io/badge/📍_Punta_Cana_Village-23000_·_República_Dominicana-0A2540?style=for-the-badge)
 ![Fundada](https://img.shields.io/badge/Fundada-2024-C9A227?style=for-the-badge)
 ![RNC](https://img.shields.io/badge/RNC-1--33--22586--7-555555?style=for-the-badge)
 
@@ -88,6 +88,6 @@ Nuestra **división tecnológica (DevOps)**: software, sitios web, sistemas a la
 
 **¿Hablamos?** Escríbenos a **[grupodiced@gmail.com](mailto:grupodiced@gmail.com)**
 
-<sub>© Grupo DiCed, S.R.L. · Santiago de los Caballeros, República Dominicana</sub>
+<sub>© Grupo DiCed, S.R.L. · Punta Cana Village, 23000, República Dominicana</sub>
 
 </div>
