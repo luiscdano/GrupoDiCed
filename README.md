@@ -12,6 +12,7 @@
 
 [![Email](https://img.shields.io/badge/grupodiced@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:grupodiced@gmail.com)
 [![Teléfono](https://img.shields.io/badge/(809)_780--5645-25D366?style=flat-square&logo=whatsapp&logoColor=white)](tel:+18097805645)
+[![Instagram](https://img.shields.io/badge/@grupo__diced-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/grupo_diced/)
 
 </div>
 
