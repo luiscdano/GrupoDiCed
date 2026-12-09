@@ -1,14 +1,16 @@
 <div align="center">
 
-# 🏛️ Grupo DiCed, S.R.L.
+<img src="assets/brand/grupodiced-isotipo.svg" alt="Grupo DiCed" width="120" />
 
-### Soluciones que crecen contigo
+# Grupo DiCed, S.R.L.
+
+### *"Building a Lasting Future"*
 
 **Finanzas · Bienes raíces · Importación · Tecnología**
 
-![Punta Cana, RD](https://img.shields.io/badge/📍_Punta_Cana_Village-23000_·_República_Dominicana-0A2540?style=for-the-badge)
-![Fundada](https://img.shields.io/badge/Fundada-2024-C9A227?style=for-the-badge)
-![RNC](https://img.shields.io/badge/RNC-1--33--22586--7-555555?style=for-the-badge)
+![Punta Cana, RD](https://img.shields.io/badge/📍_Punta_Cana_Village-23000_·_República_Dominicana-22281A?style=for-the-badge)
+![Fundada](https://img.shields.io/badge/Fundada-2024-55602D?style=for-the-badge)
+![RNC](https://img.shields.io/badge/RNC-1--33--22586--7-6B7350?style=for-the-badge)
 
 [![Email](https://img.shields.io/badge/grupodiced@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:grupodiced@gmail.com)
 [![Teléfono](https://img.shields.io/badge/(809)_780--5645-25D366?style=flat-square&logo=whatsapp&logoColor=white)](tel:+18097805645)
